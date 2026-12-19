@@ -1,3 +1,4 @@
+
 name: Build Cave Torches
 
 on:
@@ -25,11 +26,12 @@ jobs:
           gradle-version: '9.8.0'
 
       - name: Build mod
+        working-directory: ./cavetorches-26.4-project
         run: gradle build
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: Cave-Torches-26.4
-          path: build/libs/*.jar
+          path: cavetorches-26.4-project/build/libs/*.jar
           if-no-files-found: error
