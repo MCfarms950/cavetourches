@@ -53,7 +53,7 @@ public final class TorchPlacer {
             BlockState torch = Blocks.TORCH.defaultBlockState();
             if (torch.canSurvive(level, pos) && level.setBlock(pos, torch, 3, 512)) {
                 placed.add(pos);
-                level.playSound(null, pos, SoundEvents.WOOD_PLACE, SoundSource.BLOCKS, 0.6F, 1.0F);
+                level.playSound(null, pos, SoundEvents.BLOCK_WOOD_PLACE, SoundSource.BLOCKS, 0.6F, 1.0F);
             }
         }
 
