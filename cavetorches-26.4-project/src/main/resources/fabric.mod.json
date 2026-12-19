@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cavetorches",
+  "version": "${version}",
+  "name": "Cave Torches",
+  "description": "Type /cavetorches to place torches on cave floors inside the hostile-mob despawn sphere around you.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.cavetorches.CaveTorchesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
